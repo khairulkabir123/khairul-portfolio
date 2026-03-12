@@ -60,7 +60,7 @@ const Projects = () => {
                                 </p>
 
                                 <div className="flex items-center gap-4">
-                                    <button className="p-2 rounded-lg bg-white/5 border border-white/10 text-white hover:bg-primary transition-all">
+                                    <button className="p-2 rounded-lg bg-white/5 border border-white/10 text-white hover:bg-primary transition-all cursor-pointer">
 
                                     <a href={project.github}
                                     target="_blank"
@@ -74,7 +74,7 @@ const Projects = () => {
                                         href={project.liveDemo}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="flex-1 py-2 text-center rounded-lg bg-primary/20 border border-primary/20 text-primary font-bold hover:bg-primary hover:text-white transition-all"
+                                        className="flex-1 py-2 text-center rounded-lg bg-primary/20 border border-primary/20 text-primary font-bold hover:bg-primary hover:text-white transition-all cursor-pointer"
                                     >
                                         Live Demo
                                     </a>
