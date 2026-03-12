@@ -78,17 +78,20 @@ export const portfolioData = {
         {
             title: "CleftInject",
             description: "Developed a data-driven solution for operational analytics and optimization.",
-            liveDemo:"https://cleftinject.org/"
+            liveDemo:"https://cleftinject.org/",
+            github:"https://github.com/khairulkabir123"
         },
         {
             title: "contentintegritypro",
             description: "Built a real-time AI voice assistant using Eleven Labs API for conversational interactions.",
-            liveDemo:"https://contentintegritypro.com/"
+            liveDemo:"https://contentintegritypro.com/",
+            github:"https://github.com/khairulkabir123"
         },
         {
             title: "scholar.maxillofacial",
             description: "Created predictive models to forecast monthly sales trends.",
-            liveDemo:"https://scholar.maxillofacial.org/"
+            liveDemo:"https://scholar.maxillofacial.org/",
+            github:"https://github.com/khairulkabir123"
         },
     
     ],

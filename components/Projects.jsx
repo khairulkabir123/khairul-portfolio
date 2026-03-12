@@ -61,7 +61,13 @@ const Projects = () => {
 
                                 <div className="flex items-center gap-4">
                                     <button className="p-2 rounded-lg bg-white/5 border border-white/10 text-white hover:bg-primary transition-all">
+
+                                    <a href={project.github}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    >
                                         <Github size={20} />
+                                    </a>
                                     </button>
 
                                     <a
