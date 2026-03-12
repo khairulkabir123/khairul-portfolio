@@ -76,29 +76,21 @@ export const portfolioData = {
     ],
     projects: [
         {
-            title: "RAG Project",
+            title: "CleftInject",
             description: "Developed a data-driven solution for operational analytics and optimization.",
+            liveDemo:"https://cleftinject.org/"
         },
         {
-            title: "Voice Agent Project",
+            title: "contentintegritypro",
             description: "Built a real-time AI voice assistant using Eleven Labs API for conversational interactions.",
+            liveDemo:"https://contentintegritypro.com/"
         },
         {
-            title: "Sales Forecasting",
+            title: "scholar.maxillofacial",
             description: "Created predictive models to forecast monthly sales trends.",
+            liveDemo:"https://scholar.maxillofacial.org/"
         },
-        {
-            title: "Customer Segmentation",
-            description: "Applied clustering techniques for targeted marketing strategies.",
-        },
-        {
-            title: "NLP-based Feedback Analysis",
-            description: "Designed a pipeline to process textual feedback and extract actionable insights.",
-        },
-        {
-            title: "Automation Workflow Project",
-            description: "Designed end-to-end workflows with n8n/Zapier for automated data processing and reporting."
-        }
+    
     ],
     skills: {
         analysis: ["Python", "SQL", "Excel", "Tableau", "Power BI"],

@@ -63,9 +63,15 @@ const Projects = () => {
                                     <button className="p-2 rounded-lg bg-white/5 border border-white/10 text-white hover:bg-primary transition-all">
                                         <Github size={20} />
                                     </button>
-                                    <button className="flex-1 py-2 rounded-lg bg-primary/20 border border-primary/20 text-primary font-bold hover:bg-primary hover:text-white transition-all">
+
+                                    <a
+                                        href={project.liveDemo}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="flex-1 py-2 text-center rounded-lg bg-primary/20 border border-primary/20 text-primary font-bold hover:bg-primary hover:text-white transition-all"
+                                    >
                                         Live Demo
-                                    </button>
+                                    </a>
                                 </div>
                             </div>
                         </motion.div>
