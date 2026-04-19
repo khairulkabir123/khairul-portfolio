@@ -120,10 +120,10 @@ const Portfolio = () => {
               Khairul Kabir Simul
             </h1>
             <p className="text-xl md:text-2xl text-gray-300 mb-8">
-              Data Analyst & Machine Learning Engineer
+              AI Developer & Full Stack Developer
             </p>
             <p className="text-lg text-gray-400 mb-12 max-w-2xl mx-auto">
-              2.5+ years of experience in data science, machine learning, and actionable insights. 
+              2.5+ years of experience in AI development, full-stack web, and actionable insights. 
               Transforming complex data into business solutions.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
@@ -194,7 +194,27 @@ const Portfolio = () => {
                       <div>
                         <h4 className="text-white font-semibold">B.Sc. in Computer Science</h4>
                         <p className="text-gray-400">Gono Bishwabidyalay</p>
-                        <p className="text-gray-500 text-sm">CGPA: 3.08/4.00 | 2021</p>
+                        <p className="text-gray-500 text-sm">CGPA: 3.08/4.00 | October 2021</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="pt-2">
+                    <div className="flex items-start gap-3">
+                      <GraduationCap className="text-purple-400 mt-1" size={24} />
+                      <div>
+                        <h4 className="text-white font-semibold">Higher Secondary School (HSC)</h4>
+                        <p className="text-gray-400">Jamal Degree College, Rajshahi Board</p>
+                        <p className="text-gray-500 text-sm">GPA: 3.42/5.00 | 2016</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="pt-2">
+                    <div className="flex items-start gap-3">
+                      <GraduationCap className="text-purple-400 mt-1" size={24} />
+                      <div>
+                        <h4 className="text-white font-semibold">Secondary School Certificate (SSC)</h4>
+                        <p className="text-gray-400">Zenat M.S. High School, Rajshahi Board</p>
+                        <p className="text-gray-500 text-sm">GPA: 4.06/5.00 | 2013</p>
                       </div>
                     </div>
                   </div>
@@ -229,9 +249,19 @@ const Portfolio = () => {
             <div className="space-y-8">
               {[
                 {
+                  company: 'WAY-WISE TECH',
+                  role: 'AI Developer',
+                  period: 'February 1, 2026 - Present',
+                  achievements: [
+                    'Working as an AI Developer focusing on AI-based full-stack solutions',
+                    'Utilizing React, Next.js, Django, and FastAPI combined with AI & Machine Learning',
+                    'Developing automated workflows using n8n, Zapier, and make.com'
+                  ]
+                },
+                {
                   company: 'Jvai',
                   role: 'Junior Data Scientist',
-                  period: 'July 2025 - Present',
+                  period: 'July 2025 - March 5, 2026',
                   achievements: [
                     'Developed AI-powered predictive models using Python and ML techniques',
                     'Built and deployed voice agents using Eleven Labs API',
@@ -317,16 +347,16 @@ const Portfolio = () => {
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 {
-                  category: 'Data Analysis & Visualization',
-                  skills: ['Python', 'SQL', 'Excel', 'Tableau', 'Power BI']
+                  category: 'Full Stack Web Development',
+                  skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Next.js', 'Django', 'FastAPI', 'Bootstrap', 'Tailwind']
                 },
                 {
                   category: 'Machine Learning & AI',
-                  skills: ['Regression', 'Clustering', 'Predictive Modeling', 'NLP', 'Deep Learning']
+                  skills: ['Predictive Modeling', 'Computer Vision', 'Deep Learning', 'NLP']
                 },
                 {
-                  category: 'Database & Tools',
-                  skills: ['PostgreSQL', 'MySQL', 'KoboToolbox', 'n8n', 'Zapier']
+                  category: 'Data & Automation Tools',
+                  skills: ['Python', 'SQL', 'n8n', 'Zapier', 'make.com']
                 }
               ].map((category, index) => (
                 <motion.div

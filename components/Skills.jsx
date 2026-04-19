@@ -3,10 +3,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { portfolioData } from '@/data/portfolioData';
-import { Code2, Database, BrainCircuit, Wrench, Sparkles } from 'lucide-react';
+import { Code2, Database, BrainCircuit, Wrench, Sparkles, Globe } from 'lucide-react';
 
 const Skills = () => {
     const categories = [
+        { name: 'Web Dev', key: 'webDevelopment', icon: <Globe className="text-pink-400" /> },
         { name: 'Analysis & Viz', key: 'analysis', icon: <Code2 className="text-blue-400" /> },
         { name: 'Databases', key: 'database', icon: <Database className="text-green-400" /> },
         { name: 'AI & ML', key: 'machineLearning', icon: <BrainCircuit className="text-purple-400" /> },

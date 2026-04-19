@@ -29,14 +29,14 @@ const About = () => {
                                     <Award size={24} />
                                 </div>
                                 <h3 className="font-bold text-white mb-2">Experience</h3>
-                                <p className="text-slate-400 text-sm">2.5+ Years in Data Science & ML</p>
+                                <p className="text-slate-400 text-sm">2.5+ Years in Full-Stack & AI</p>
                             </div>
                             <div className="p-6 rounded-2xl bg-slate-800/40 border border-slate-700/50">
                                 <div className="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center text-secondary mb-4">
                                     <BookOpen size={24} />
                                 </div>
                                 <h3 className="font-bold text-white mb-2">Projects</h3>
-                                <p className="text-slate-400 text-sm">Focused on RAG, AI & Automation</p>
+                                <p className="text-slate-400 text-sm">Focused on Web Apps, AI & Automation</p>
                             </div>
                         </div>
                     </motion.div>
